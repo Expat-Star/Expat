@@ -1,2 +1,2 @@
-{"name":"Дни в Латвии","short_name":"Дни LV","lang":"ru","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#f6f4f1","theme_color":"#8E1B2E",
+{"name":"Expat","short_name":"Expat","lang":"ru","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#f6f4f1","theme_color":"#8E1B2E",
 "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
